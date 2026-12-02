@@ -1,0 +1,300 @@
+@font-face {
+    font-family:"Nasalization Rg.otf" ;
+    src: url(fontes/Nasalization\ Rg.otf);
+}
+
+
+body{
+    background-color: rgb(1, 119, 255);
+    margin: 0;
+}
+
+#menu {
+    background-color: #fa0255;
+    width: 350px;
+    height: 1500px;
+    text-align: center;
+    box-shadow: 5px 0px 6px rgba(0, 0, 0, 0.5);
+    margin-top: -32px;
+  }
+
+.logo {
+    width: 150px;
+    margin-top: 70px;
+    border-radius: 50%;
+    border: 6px double #000000;
+    box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+}
+
+h1, h2 {
+    color: #f8f2f6;
+    font-family: "Nasalization Rg.otf";
+    font-size: 1.5rem;
+    text-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+}
+
+.links1 {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-family: sans-serif;
+    display: flex;
+    padding: 1rem 0;
+    flex-direction: column;
+    transition: all 0.7s ease;
+}
+
+.links1:hover {
+    background-color:#8400f0 ;
+    color: #000;
+    font-weight: 600;
+}
+
+header{
+    float: left;
+}
+
+.info01 {
+    background-color: #fff;
+    margin: 2rem 1rem 1rem 23rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+}
+
+.info02 {
+    background-color: #fff;
+    margin: 2rem 1rem 1rem 1rem;
+    padding: 0.5rem;
+    border-radius: 1rem 0;
+    box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+    width: 300px;
+    height: 200px;
+}
+
+.info03 {
+    background-color: #fff;
+    margin: 2rem 1rem 1rem 1rem;
+    padding: 0.5rem;
+    border-radius: 1rem 0;
+    box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+    width: 300px;
+   
+}
+
+.info04 {
+    background-color: #fff;
+    margin: 2rem 1rem 1rem 1rem;
+    padding: 0.5rem;
+    border-radius: 1rem 0;
+    box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+    width: 300px;
+    height: auto;
+}
+
+.info05 {
+    background-color: #fff;
+    margin: 2rem 1rem 1rem 1rem;
+    padding: 0.5rem;
+    border-radius: 1rem 0;
+    box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+    width: 300px;
+    height: 200px;
+}
+
+.info06 {
+    background-color: #fff;
+    margin: 2rem 1rem 1rem 1rem;
+    padding: 0.5rem;
+    border-radius: 1rem 0;
+    box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+    width: 300px;
+    height: 200px;
+}
+
+.info07 {
+    background-color: #fff;
+    margin: 2rem 1rem 1rem 1rem;
+    padding: 0.5rem;
+    border-radius: 1rem 0;
+    box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+    width: 300px;
+    height: 200px;
+}
+
+.info08 {
+    background-color: #fff;
+    margin: 2rem 1rem 1rem 1rem;
+    padding: 0.5rem;
+    border-radius: 1rem 0;
+    box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+    width: 300px;
+    height: 200px;
+}
+
+#conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+footer {
+    background-color: #0a95eb;
+    color: #fff;
+    font-size: 1.8rem;
+    text-align: center;
+    clear: both;
+    font-family: sans-serif;
+    padding: 0.5rem;
+}
+
+h3 {
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: sans-serif;
+    text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+p, summary {
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 1rem;
+    text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+summary {
+    margin-top: 15px;
+}
+
+li {
+    color: rgb(23, 53, 54);
+    font-family: sans-serif;
+}
+
+#mapa {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+/* ===== TABELA DE HABILIDADES ===== */
+
+.container {
+    background-color: rgb(0, 162, 255);
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4);
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+.container h1 {
+    text-align: center;
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.container table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.container th {
+    background-color: #81919b;
+    color: #fff;
+    padding: 15px 10px;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.container td {
+    padding: 18px 10px;
+    text-align: center;
+    color: #173536;
+    border-bottom: 1px solid #ddd;
+}
+
+.container tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+.container tbody tr:hover {
+    background-color: #eee8eb;
+}
+
+/* Fundo das barras */
+
+.container .barra {
+    width: 100%;
+    height: 18px;
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Animação das barras */
+
+.container .progresso {
+    height: 100%;
+    width: 0;
+    border-radius: 20px;
+    animation: preencher 2s ease forwards;
+}
+
+.container .html {
+    --porcentagem: 5%;
+    background-color: #e96b35;
+}
+
+.container .css {
+    --porcentagem: 5%;
+    background-color: #2965f1;
+    animation-delay: 0.3s;
+}
+
+.container .java {
+    --porcentagem: 0%;
+    background-color: #e8b44b;
+}
+
+@keyframes preencher {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: var(--porcentagem);
+    }
+}
+
+/* Adaptação para celulares */
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    .container h1 {
+        font-size: 1.5rem;
+    }
+
+    .container th,
+    .container td {
+        padding: 12px 5px;
+        font-size: 0.8rem;
+    }
+
+    .container .barra {
+        min-width: 60px;
+        height: 12px;
+    }
+}
